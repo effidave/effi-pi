@@ -1,0 +1,15 @@
+{
+  "_comment": "Static fallback table of model context windows in tokens. Used when ctx.modelRegistry cannot resolve the window. Override per-model via deterministic.contextWindowOverrides.",
+  "claude-haiku-4.5": 200000,
+  "claude-sonnet-4.5": 200000,
+  "claude-sonnet-4.6": 200000,
+  "claude-opus-4.7": 200000,
+  "claude-3-5-sonnet": 200000,
+  "claude-3-7-sonnet": 200000,
+  "gpt-4o": 128000,
+  "gpt-4o-mini": 128000,
+  "gpt-4-turbo": 128000,
+  "gpt-5": 400000,
+  "o1": 200000,
+  "o3": 200000
+}

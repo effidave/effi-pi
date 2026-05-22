@@ -1,0 +1,55 @@
+{
+  "startedAt": "2026-05-14T06:18:46.173Z",
+  "plan": [
+    {
+      "slot": 1,
+      "method": "M3",
+      "variant": "A"
+    },
+    {
+      "slot": 2,
+      "method": "M1",
+      "variant": "B"
+    },
+    {
+      "slot": 3,
+      "method": "M2",
+      "variant": "B"
+    },
+    {
+      "slot": 4,
+      "method": "M3",
+      "variant": "B"
+    },
+    {
+      "slot": 5,
+      "method": "M1",
+      "variant": "A"
+    },
+    {
+      "slot": 6,
+      "method": "M4",
+      "variant": "A"
+    },
+    {
+      "slot": 7,
+      "method": "M5",
+      "variant": "A"
+    },
+    {
+      "slot": 8,
+      "method": "M5",
+      "variant": "B"
+    },
+    {
+      "slot": 9,
+      "method": "M2",
+      "variant": "A"
+    },
+    {
+      "slot": 10,
+      "method": "M4",
+      "variant": "B"
+    }
+  ]
+}

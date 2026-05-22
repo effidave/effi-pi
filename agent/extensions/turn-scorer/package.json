@@ -1,0 +1,7 @@
+{
+  "name": "@local/pi-turn-scorer",
+  "version": "0.1.0",
+  "description": "Per-turn harness quality scorer for pi. Flags low-quality turns and writes evidence for UC1a consolidation.",
+  "private": true,
+  "type": "module"
+}

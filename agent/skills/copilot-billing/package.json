@@ -1,0 +1,13 @@
+{
+  "name": "copilot-billing",
+  "version": "1.0.0",
+  "description": "Check GitHub Copilot premium request usage and billing",
+  "main": "usage.js",
+  "type": "module",
+  "bin": {
+    "copilot-billing": "usage.js"
+  },
+  "dependencies": {
+    "@octokit/core": "^5.0.0"
+  }
+}

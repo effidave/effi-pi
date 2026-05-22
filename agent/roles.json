@@ -1,0 +1,12 @@
+{
+  "code": {
+    "instructionsFile": "extensions/role-switcher/roles/code.md"
+  },
+  "legal": {
+    "instructionsFile": "extensions/role-switcher/roles/legal.md"
+  },
+  "minimal": {
+    "instructionsFile": "extensions/role-switcher/roles/minimal.md",
+    "_comment": ""
+  }
+}

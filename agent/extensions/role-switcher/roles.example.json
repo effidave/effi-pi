@@ -1,0 +1,17 @@
+{
+  "code": {
+    "instructionsFile": "~/.pi/agent/extensions/role-switcher/roles/code.md"
+  },
+  "legal": {
+    "instructionsFile": "~/.pi/agent/extensions/role-switcher/roles/legal.md"
+  }
+}
+
+/* 
+    "provider": "anthropic",
+    "model": "claude-opus-4.7",
+    "thinkingLevel": "high",
+    "tools": ["read", "grep", "find", "ls"],
+    "_comment_v0.2": "extensions field will be wired in v0.2 — safe to add now.",
+    "extensions": [],
+*/

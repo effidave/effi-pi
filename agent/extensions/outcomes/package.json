@@ -1,0 +1,13 @@
+{
+  "name": "@local/pi-outcomes",
+  "version": "0.1.0",
+  "description": "Rubric-based self-verification loop for pi — replicates Anthropic CMA Outcomes in a single session.",
+  "type": "module",
+  "main": "index.ts",
+  "keywords": ["pi", "pi-extension", "outcomes", "rubric", "grader"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0",
+    "@earendil-works/pi-ai": ">=1.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ERR_TOOL_FAILURE":         "tool-resilience",
+  "ERR_STOP_REASON_ERROR":    "tool-resilience",
+  "BASH_ERROR_EXIT":          "tool-resilience",
+  "ERR_STOP_REASON_LENGTH":   "context-management",
+  "CONTEXT_NEAR_LIMIT":       "context-management",
+  "CONTEXT_COMPACTED":        "context-management",
+  "LOOP_TOOL_REPEAT":         "loop-recovery",
+  "LOOP_STALL":               "loop-recovery",
+  "COST_HIGH":                "cost-control",
+  "THINKING_OFF":             "reasoning-quality"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@local/pi-billing-footer",
+  "version": "0.2.0",
+  "description": "pi extension that replaces the default footer with a session-tokens + GitHub Copilot billing + model/branch three-zone layout. Also renders extension status chips set via ctx.ui.setStatus().",
+  "type": "module",
+  "main": "index.ts",
+  "keywords": ["pi", "pi-extension", "billing", "copilot", "footer"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0",
+    "@earendil-works/pi-ai": ">=1.0.0",
+    "@earendil-works/pi-tui": ">=1.0.0"
+  }
+}

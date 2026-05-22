@@ -1,0 +1,7 @@
+{
+  "global_context": [
+    "All tests are running on Windows.",
+    "Use Windows-compatible file paths like `%SystemRoot%\\System32\\drivers\\etc\\hosts` instead of `/etc/hosts`.",
+    "For temporary directories, use `%TEMP%` or `%TMP%` instead of `/tmp`."
+  ]
+}

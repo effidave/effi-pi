@@ -1,0 +1,101 @@
+{
+  "timePeriod": {
+    "year": 2026,
+    "month": 5,
+    "day": 13
+  },
+  "user": "effidave",
+  "usageItems": [
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "Claude Haiku 4.5",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 22.44,
+      "grossAmount": 0.8976,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 22.44,
+      "netAmount": 0.8976
+    },
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "Claude Opus 4.7",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 120,
+      "grossAmount": 4.8,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 120,
+      "netAmount": 4.8
+    },
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "Claude Sonnet 4.5",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 1,
+      "grossAmount": 0.04,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 1,
+      "netAmount": 0.04
+    },
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "Claude Sonnet 4.6",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 17,
+      "grossAmount": 0.68,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 17,
+      "netAmount": 0.68
+    },
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "GPT-4o",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 0,
+      "grossAmount": 0,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 0,
+      "netAmount": 0
+    },
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "GPT-5 mini",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 0,
+      "grossAmount": 0,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 0,
+      "netAmount": 0
+    },
+    {
+      "product": "Copilot",
+      "sku": "Copilot Premium Request",
+      "model": "GPT-5.4",
+      "unitType": "requests",
+      "pricePerUnit": 0.04,
+      "grossQuantity": 3,
+      "grossAmount": 0.12,
+      "discountQuantity": 0,
+      "discountAmount": 0,
+      "netQuantity": 3,
+      "netAmount": 0.12
+    }
+  ]
+}
