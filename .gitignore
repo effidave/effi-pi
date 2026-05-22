@@ -38,6 +38,12 @@ agent/experiments/ollama_proxy_stdout.log
 agent/experiments/cursor-model-cache.json
 
 # ============================================================
+# EXTENSION RUNTIME / GENERATED OUTPUT
+# ============================================================
+agent/extensions/billing-footer/logs/
+agent/extensions/*/tmp/
+
+# ============================================================
 # PI INTERNAL
 # ============================================================
 agent/concerns/.manifest.tmp.*
